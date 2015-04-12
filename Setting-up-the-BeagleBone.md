@@ -16,4 +16,20 @@ to install git. Now download the repository with
 
     # git clone --recursive https://github.com/HamiltonChris/halo-project.git
 
-in the home directory.
+in the home directory. Next go into the halo-project/beaglebone directory and run make install to install all dependencies.
+ 
+    # cd halo-project/beaglbone
+    # make install
+
+Next run make enable to start the suitcontroller executable when the beaglebone starts up.
+
+    # make enable
+
+Finally you can reboot the board and suitcontroller will launch on start up. 
+
+    # reboot
+
+If you want to turn off the service you can run make disable to turn off the service.
+
+    # make disable
+
