@@ -14,6 +14,6 @@ Connect the beaglebone to the internet via ethernet or wifi. To download the app
 
 to install git. Now download the repository with
 
-    # git clone --recursive https://github.com/HamiltonChris/halo-project.wiki.git
+    # git clone --recursive https://github.com/HamiltonChris/halo-project.git
 
 in the home directory.
