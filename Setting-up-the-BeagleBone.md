@@ -1,6 +1,6 @@
 # Setting up the BeagleBone
 
-This page will describe the procedure for running the application on the beaglebone black. The BeagleBone must be running Debian (version?). You need to be able to ssh into the BeagleBone Black to run this app. (TODO: add a description how)
+This page will describe the procedure for running the application on the beaglebone black. The BeagleBone must be running Debian (version?). You need to be able to ssh into the BeagleBone Black to run this app. (TODO: add a description how). EDIT - Actually, the serial connection works perfectly well for this purpose.
 
 ## Downloading the app
 
