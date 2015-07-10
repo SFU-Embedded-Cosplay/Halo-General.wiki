@@ -1,6 +1,6 @@
 # Setting up the BeagleBone
 
-This page will describe the procedure for running the application on the beaglebone black. The BeagleBone must be running Debian (version?). You need to be able to ssh into the BeagleBone Black to run this app. (TODO: add a description how). EDIT - Actually, the serial connection works perfectly well for this purpose.
+This page will describe the procedure for running the application on the BeagleBone black. The BeagleBone must be running Debian (version?). You must have either have a serial connection to or an SSH connection with the BeagleBone Black to install this application.
 
 ## Downloading the app
 
@@ -14,11 +14,11 @@ Connect the beaglebone to the internet via ethernet or wifi. To download the app
 
 to install git. Now download the repository with
 
-    # git clone --recursive https://github.com/HamiltonChris/halo-project.git
+    # git clone --recursive https://github.com/SFU-Embedded-Cosplay/Halo-Suit-BeagleBone.git
 
 in the home directory. Next go into the halo-project/beaglebone directory and run make install to install all dependencies.
  
-    # cd halo-project/beaglbone
+    # cd Halo-Suit-BeagleBone/beaglebone
     # make install
 
 Next run make enable to start the suitcontroller executable when the beaglebone starts up.
