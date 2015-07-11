@@ -1,0 +1,1 @@
+This page has all the info on the beaglebone 
