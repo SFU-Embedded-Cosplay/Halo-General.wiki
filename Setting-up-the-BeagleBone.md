@@ -18,7 +18,7 @@ to install git. Now download the repository with
 
 in the home directory. Next go into the halo-project/beaglebone directory and run make install to install all dependencies.
  
-    # cd Halo-Suit-BeagleBone/beaglebone
+    # cd Halo-Suit-BeagleBone
     # sudo make install
 
 Next run make enable to start the suitcontroller executable when the beaglebone starts up.
