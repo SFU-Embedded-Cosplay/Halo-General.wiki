@@ -15,7 +15,7 @@ $git config user.email "<github email>"
 $git config user.name "<github username>"
 $git config --global core.editor "<editor>"
 ```
-The first two lines will set your identity which is used when you create commits. If you only use one git account then you can add a ```--global``` flag after the ```config``` to set it for all repos on your system, I would be aware of this if you ever have need to use another git account on your system. The last line changes the editor used by git when making a commit message, rebasing, or anything else, this can be set to your favourite editor (vim, emacs, sublime, atom, gedit(really?), g++).
+The first two lines will set your identity which is used when you create commits. If you only use one git account then you can add a ```--global``` flag after the ```config``` to set it for all repos on your system, I would be aware of this if you ever have need to use another git account on your system. The last line changes the editor used by git when making a commit message, rebasing, and a few other important commands, this can be set to your favourite editor (vim, emacs, sublime, atom, gedit(really?), g++).
 
 # Issues
 Github issues are where we keep track of tasks, enhancements, bugs, questions and miscellaneous documentation.it is also the best place to start to looking for work to contribute to. if there is a task that is tagged "help wanted" that means it is a task that currently needs someone to contribute to it. these issues will have a description of the problem, and possibly a checklist and/or some useful resources. if you decide to do this task self assign your self to it and if it's a small task you can remove the "help wanted" label as well so that people know that the task is being worked on by someone. if you have any questions about that task you can comment in the issue or message the one who posted it. if you have a question or come across a bug while working on the project an issues is a good way to document it. even after an issue has been closed it can still be useful since it documents any changes that were made and what their rational was. also any solved bugs or answered questions may be relevant to someone else later on and may save them some time.
@@ -64,7 +64,7 @@ This will increase the scalability of adding new hardware while
 simplifying the structure for accessing the file descriptors for
 the GPIO.
 ```
-When finished writing the message save and quit the editor and the commit should finish. It's good practice to commit often since it will make what you're doing more transparent and as well a making it easier to undo changes if we ever need to rebase in the future. After one or more commits you can sync up your repo with the Github repo by doing a push. We only want to push our branch to a branch on the github repo which can be done with:
+When finished writing the message save and quit the editor and the commit should finish. It's good practice to commit often since it will make what you're doing more transparent and as well a making it easier to undo changes if we ever need to adjust the commit history in the future. After one or more commits you can sync up your repo with the Github repo by doing a push. We only want to push our branch to a branch on the github repo which can be done with:
 ``` 
 $git push origin <branch name> 
 ```
