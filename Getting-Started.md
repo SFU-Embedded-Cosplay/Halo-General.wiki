@@ -25,11 +25,11 @@ When making changes you shouldn't directly make changes to the master branch ins
 ```
 $git branch
 ```
-this will print all branches in the local repo, one of them will have an asterisk next to it which indicates the branch you are currently on. you can switch branches by with:
+this will print all branches in the local repo (on your PC), one of them will have an asterisk next to it which indicates the branch you are currently on. you can switch branches by with:
 ```
 $git checkout <branch name>
 ```
-if there is a pre-existing branch in the main repo that is not in the local repo you can retrieve it with:
+if there is a pre-existing branch in the main repo (Github repo) that is not in the local repo you can retrieve it with:
 ```
 $git fetch <branch name>
 ```
