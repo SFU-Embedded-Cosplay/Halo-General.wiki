@@ -1,5 +1,9 @@
 # Setting up the BeagleBone
 
+## Windows installation
+
+For anyone interested in working on the beaglebone in a windows environment I found https://www.youtube.com/watch?t=165&v=fzRVVtGNfj8 was very informative and easy to follow.
+
 This page will describe the procedure for running the application on the BeagleBone black. The BeagleBone must be running Debian (version?). You must have either have a serial connection to or an SSH connection with the BeagleBone Black to install this application.
 
 ## Downloading the app
